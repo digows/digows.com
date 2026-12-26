@@ -1920,15 +1920,17 @@
   .about-human.about-human--cinematic > .about-studio-video { opacity: .44; }
 }
 
-/* Agent portfolio: Kavor leads with a product CTA; the remaining cards show the wider repertoire. */
+/* Product portfolio: Kavor and Jarvix share the lead row; three and two further products complete the grid. */
 .about-agent-grid.about-agent-grid--links {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 1rem;
 }
 
 .about-agent-grid--links .about-agent-card {
   display: flex;
+  --card-accent: 143 170 255;
+  grid-column: span 2;
   min-height: 22rem;
   padding: 0;
   flex-direction: column;
@@ -1942,7 +1944,11 @@
   transition: border-color 220ms ease, box-shadow 220ms ease, transform 220ms ease;
 }
 
-.about-agent-grid--links .about-agent-card:hover {
+.about-agent-grid--links .about-agent-card:nth-last-child(-n + 2) {
+  grid-column: span 3;
+}
+
+.about-agent-grid--links a.about-agent-card:hover {
   border-color: color-mix(in srgb, var(--about-blue) 68%, transparent);
   box-shadow: 0 2rem 5rem color-mix(in srgb, var(--about-violet) 13%, rgb(0 0 0 / 18%));
   transform: translateY(-.4rem);
@@ -1999,10 +2005,10 @@
   flex-direction: column;
 }
 
-.about-agent-card .about-agent-card__index {
+.about-agent-card .about-agent-card__category {
   color: var(--about-violet);
-  font: 750 .65rem/1 var(--font-mono);
-  letter-spacing: .1em;
+  font: 750 .72rem/1.3 var(--font-interface);
+  letter-spacing: .04em;
 }
 
 .about-agent-grid--links .about-agent-card h3,
@@ -2019,10 +2025,22 @@
   line-height: 1.55;
 }
 
-.about-agent-card--kortex .about-agent-card__visual {
+.about-agent-card--keuron .about-agent-card__visual {
   background:
     radial-gradient(circle at 50% 46%, rgb(61 151 212 / 22%), transparent 62%),
     #08111d;
+}
+
+.about-agent-card--gamifier .about-agent-card__visual {
+  background:
+    radial-gradient(circle at 50% 46%, rgb(238 45 124 / 20%), transparent 62%),
+    #150b14;
+}
+
+.about-agent-card--treinaldo .about-agent-card__visual {
+  background:
+    radial-gradient(circle at 50% 46%, rgb(255 201 31 / 18%), transparent 62%),
+    #14120b;
 }
 
 .about-agent-card--viafronteira .about-agent-card__visual {
@@ -2053,69 +2071,67 @@
 }
 
 .about-agent-grid--links .about-agent-card--featured {
-  display: grid;
-  min-height: 25rem;
-  grid-column: 1 / -1;
-  grid-template-columns: minmax(16rem, .68fr) minmax(0, 1fr);
-  border-color: rgb(8 211 240 / 36%);
+  --card-accent: 8 211 240;
+  grid-column: span 3;
+  border-color: rgb(var(--card-accent) / 36%);
   background: #090c12;
   color: #f5f7fb;
 }
 
-.about-agent-card--featured .about-agent-card__visual {
-  min-height: 25rem;
-  border-right: 1px solid rgb(8 211 240 / 22%);
-  border-bottom: 0;
-  background:
-    radial-gradient(circle at 50% 45%, rgb(8 211 240 / 17%), transparent 56%),
-    linear-gradient(145deg, #06141a, #080b11 62%);
+.about-agent-grid--links .about-agent-card--jarvix {
+  --card-accent: 255 118 74;
 }
 
-.about-agent-card--featured .about-agent-card__visual::after {
-  position: absolute;
-  inset: 10%;
-  border: 1px solid rgb(8 211 240 / 12%);
-  border-radius: 50%;
-  content: "";
-  box-shadow: 0 0 4rem rgb(8 211 240 / 8%);
+.about-agent-card--featured .about-agent-card__visual {
+  min-height: 16rem;
+  border-bottom-color: rgb(var(--card-accent) / 22%);
+  background:
+    radial-gradient(circle at 50% 45%, rgb(var(--card-accent) / 18%), transparent 56%),
+    #080b11;
 }
 
 .about-agent-card--featured .about-agent-card__visual img {
-  z-index: 1;
-  width: min(62%, 14rem);
+  width: min(48%, 10rem);
 }
 
 .about-agent-card--featured .about-agent-card__content {
-  padding: clamp(2rem, 5vw, 4.5rem);
-  justify-content: center;
+  padding: clamp(1.6rem, 3vw, 2.5rem);
+}
+
+.about-agent-card--featured .about-agent-card__category {
+  color: rgb(var(--card-accent));
 }
 
 .about-agent-grid--links .about-agent-card--featured h3,
 .about-agent-grid--links .about-agent-card--featured:has(img) h3 {
-  margin-top: 1.5rem;
-  font-size: clamp(3.2rem, 7vw, 6.5rem);
-  letter-spacing: -.06em;
+  font-size: clamp(2.8rem, 5vw, 4.4rem);
+  letter-spacing: -.05em;
 }
 
 .about-agent-grid--links .about-agent-card--featured p {
-  max-width: 42rem;
   color: #aeb6c5;
-  font: clamp(1rem, 1.6vw, 1.2rem)/1.6 var(--font-display);
+  font: clamp(1rem, 1.4vw, 1.1rem)/1.6 var(--font-display);
 }
 
-.about-agent-card__cta {
+.about-agent-card__cta,
+.about-agent-card__status {
   display: inline-flex;
   width: fit-content;
-  gap: .8rem;
+  gap: .5rem;
   align-items: center;
-  margin-top: 2rem;
-  padding: .75rem 1rem;
-  border: 1px solid rgb(8 211 240 / 52%);
-  border-radius: 999px;
-  background: rgb(8 211 240 / 8%);
-  color: #32dbee;
-  font: 750 .75rem/1 var(--font-interface);
-  letter-spacing: .04em;
+  margin-top: auto;
+  padding-top: 1.4rem;
+  color: var(--about-blue);
+  font: 750 .78rem/1.2 var(--font-interface);
+}
+
+.about-agent-card__status {
+  color: var(--muted);
+}
+
+.about-agent-card--featured .about-agent-card__cta {
+  color: rgb(var(--card-accent));
+  font-size: .9rem;
 }
 
 @media (max-width: 900px) {
@@ -2123,8 +2139,12 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .about-agent-grid--links .about-agent-card--featured {
-    grid-template-columns: minmax(13rem, .72fr) minmax(0, 1fr);
+  .about-agent-grid--links .about-agent-card:nth-child(n) {
+    grid-column: span 1;
+  }
+
+  .about-agent-grid--links .about-agent-card:last-child {
+    grid-column: 1 / -1;
   }
 }
 
@@ -2133,24 +2153,7 @@
     grid-template-columns: 1fr;
   }
 
-  .about-agent-grid--links .about-agent-card--featured {
-    display: flex;
+  .about-agent-grid--links .about-agent-card {
     min-height: auto;
-    flex-direction: column;
-  }
-
-  .about-agent-card--featured .about-agent-card__visual {
-    min-height: 16rem;
-    border-right: 0;
-    border-bottom: 1px solid rgb(8 211 240 / 22%);
-  }
-
-  .about-agent-card--featured .about-agent-card__content {
-    padding: 2rem 1.45rem 2.2rem;
-  }
-
-  .about-agent-grid--links .about-agent-card--featured h3,
-  .about-agent-grid--links .about-agent-card--featured:has(img) h3 {
-    font-size: clamp(3rem, 17vw, 4.8rem);
   }
 }

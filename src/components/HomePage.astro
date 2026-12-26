@@ -51,7 +51,7 @@ const hasLongHeroTitle = [...copy.title].length > 27;
         <a href={getSiteRoutePath("about", language)}>{copy.profile} <span aria-hidden="true">→</span></a>
       </nav>
     </div>
-    <HomeProjectBanner spotlight={copy.projectSpotlight} />
+    <HomeProjectBanner label={copy.projectsLabel} spotlights={copy.projectSpotlights} />
   </header>
   <section class="post-list" aria-labelledby="latest-posts">
     <header class="post-list__header">

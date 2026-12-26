@@ -2,7 +2,7 @@ import type { Locale } from "../../../i18n/locales";
 
 export interface HomeProjectSpotlight
 {
-  readonly eyebrow: string;
+  readonly name: "Kavor" | "Jarvix";
   readonly title: string;
   readonly description: string;
   readonly cta: string;
@@ -24,7 +24,8 @@ export interface HomeContent
   readonly listTitle: string;
   readonly archive: string;
   readonly empty: string;
-  readonly projectSpotlight: HomeProjectSpotlight;
+  readonly projectsLabel: string;
+  readonly projectSpotlights: readonly HomeProjectSpotlight[];
 }
 
 export const homeContent: Readonly<Record<Locale, HomeContent>> = {
@@ -42,13 +43,23 @@ export const homeContent: Readonly<Record<Locale, HomeContent>> = {
     listTitle: "Ideas from practice.",
     archive: "View the complete archive",
     empty: "The archive is being prepared.",
-    projectSpotlight: {
-      eyebrow: "Check out my latest pet project",
-      title: "Engineering work deserves more than a chat.",
-      description: "Kavor connects coding agents, specifications, files, terminals, decisions, and evidence in one durable visual workspace.",
-      cta: "Explore Kavor",
-      href: "https://agentkavor.com/en",
-    },
+    projectsLabel: "Projects I am building",
+    projectSpotlights: [
+      {
+        name: "Kavor",
+        title: "Engineering work deserves more than a chat.",
+        description: "Kavor connects coding agents, specifications, files, terminals, decisions, and evidence in one durable visual workspace.",
+        cta: "Explore Kavor",
+        href: "https://agentkavor.com/en",
+      },
+      {
+        name: "Jarvix",
+        title: "An agent on your app's WhatsApp. With one prompt.",
+        description: "Jarvix adds an agent to your app that already knows how to talk to people on WhatsApp, Telegram, Discord, and other channels.",
+        cta: "Explore Jarvix",
+        href: "https://agentjarvix.com/en/",
+      },
+    ],
   },
   "pt-BR": {
     title: "Software fora do happy path.",
@@ -64,13 +75,23 @@ export const homeContent: Readonly<Record<Locale, HomeContent>> = {
     listTitle: "Ideias que vêm da prática.",
     archive: "Ver o arquivo completo",
     empty: "O arquivo está sendo preparado.",
-    projectSpotlight: {
-      eyebrow: "Conheça meu projeto mais recente",
-      title: "Engenharia merece mais do que um chat.",
-      description: "Kavor conecta coding agents, especificações, arquivos, terminais, decisões e evidências em um workspace visual e durável.",
-      cta: "Explorar o Kavor",
-      href: "https://agentkavor.com/pt-br",
-    },
+    projectsLabel: "Projetos que estou construindo",
+    projectSpotlights: [
+      {
+        name: "Kavor",
+        title: "Engenharia merece mais do que um chat.",
+        description: "Kavor conecta coding agents, especificações, arquivos, terminais, decisões e evidências em um workspace visual e durável.",
+        cta: "Explorar o Kavor",
+        href: "https://agentkavor.com/pt-br",
+      },
+      {
+        name: "Jarvix",
+        title: "Um agente no WhatsApp do seu app. Com um prompt.",
+        description: "Jarvix coloca no seu app um agente que já sabe conversar com pessoas no WhatsApp, Telegram, Discord e outros canais.",
+        cta: "Explorar o Jarvix",
+        href: "https://agentjarvix.com/pt/",
+      },
+    ],
   },
   es: {
     title: "Software después del happy path.",
@@ -86,13 +107,23 @@ export const homeContent: Readonly<Record<Locale, HomeContent>> = {
     listTitle: "Ideas que nacen de la práctica.",
     archive: "Ver el archivo completo",
     empty: "El archivo se está preparando.",
-    projectSpotlight: {
-      eyebrow: "Conoce mi proyecto más reciente",
-      title: "La ingeniería merece más que un chat.",
-      description: "Kavor conecta coding agents, especificaciones, archivos, terminales, decisiones y evidencias en un espacio de trabajo visual y duradero.",
-      cta: "Explorar Kavor",
-      href: "https://agentkavor.com/es",
-    },
+    projectsLabel: "Proyectos que estoy construyendo",
+    projectSpotlights: [
+      {
+        name: "Kavor",
+        title: "La ingeniería merece más que un chat.",
+        description: "Kavor conecta coding agents, especificaciones, archivos, terminales, decisiones y evidencias en un espacio de trabajo visual y duradero.",
+        cta: "Explorar Kavor",
+        href: "https://agentkavor.com/es",
+      },
+      {
+        name: "Jarvix",
+        title: "Un agente en el WhatsApp de tu app. Con un prompt.",
+        description: "Jarvix incorpora a tu app un agente que ya sabe conversar con personas en WhatsApp, Telegram, Discord y otros canales.",
+        cta: "Explorar Jarvix",
+        href: "https://agentjarvix.com/es/",
+      },
+    ],
   },
   fr: {
     title: "Le logiciel après le happy path.",
@@ -108,13 +139,23 @@ export const homeContent: Readonly<Record<Locale, HomeContent>> = {
     listTitle: "Des idées issues de la pratique.",
     archive: "Voir toutes les archives",
     empty: "Les archives sont en préparation.",
-    projectSpotlight: {
-      eyebrow: "Découvrez mon projet le plus récent",
-      title: "L’ingénierie mérite mieux qu’un simple chat.",
-      description: "Kavor relie coding agents, spécifications, fichiers, terminaux, décisions et preuves dans un espace de travail visuel et durable.",
-      cta: "Découvrir Kavor",
-      href: "https://agentkavor.com/fr",
-    },
+    projectsLabel: "Les projets que je construis",
+    projectSpotlights: [
+      {
+        name: "Kavor",
+        title: "L’ingénierie mérite mieux qu’un simple chat.",
+        description: "Kavor relie coding agents, spécifications, fichiers, terminaux, décisions et preuves dans un espace de travail visuel et durable.",
+        cta: "Découvrir Kavor",
+        href: "https://agentkavor.com/fr",
+      },
+      {
+        name: "Jarvix",
+        title: "Un agent sur le WhatsApp de votre application. Avec un prompt.",
+        description: "Jarvix ajoute à votre application un agent qui sait déjà parler aux gens sur WhatsApp, Telegram, Discord et d’autres canaux.",
+        cta: "Découvrir Jarvix",
+        href: "https://agentjarvix.com/en/",
+      },
+    ],
   },
   "zh-Hans": {
     title: "越过 happy path 之后的软件。",
@@ -130,12 +171,22 @@ export const homeContent: Readonly<Record<Locale, HomeContent>> = {
     listTitle: "源于实践的思考。",
     archive: "查看完整归档",
     empty: "文章归档正在准备中。",
-    projectSpotlight: {
-      eyebrow: "看看我最近在做的项目",
-      title: "工程工作不该止于一次聊天。",
-      description: "Kavor 将 coding agent、规格、文件、终端、决策与证据连接在一个持久的可视化工作空间中。",
-      cta: "探索 Kavor",
-      href: "https://agentkavor.com/zh",
-    },
+    projectsLabel: "我正在构建的项目",
+    projectSpotlights: [
+      {
+        name: "Kavor",
+        title: "工程工作不该止于一次聊天。",
+        description: "Kavor 将 coding agent、规格、文件、终端、决策与证据连接在一个持久的可视化工作空间中。",
+        cta: "探索 Kavor",
+        href: "https://agentkavor.com/zh",
+      },
+      {
+        name: "Jarvix",
+        title: "一条提示词，让你的应用在 WhatsApp 上拥有智能体。",
+        description: "Jarvix 为你的应用加入一个懂得与人沟通的智能体，支持 WhatsApp、Telegram、Discord 等渠道。",
+        cta: "探索 Jarvix",
+        href: "https://agentjarvix.com/en/",
+      },
+    ],
   },
 };
