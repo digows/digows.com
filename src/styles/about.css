@@ -2138,10 +2138,6 @@
   text-align: right;
 }
 
-.about-ledger__link--pending {
-  color: var(--muted);
-}
-
 @media (max-width: 860px) {
   .about-portfolio-header,
   .about-lead {

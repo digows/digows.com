@@ -68,10 +68,8 @@ export interface AboutContent
       readonly name: string;
       readonly category: string;
       readonly body: string;
-      /** Absent while the product has no public site; the card then shows its status instead of a link. */
-      readonly href?: string;
-      readonly cta?: string;
-      readonly status?: string;
+      readonly href: string;
+      readonly cta: string;
     }[];
   };
   readonly human: {
@@ -216,7 +214,8 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
           name: "Treinaldo",
           category: "Academias de artes marciais",
           body: "Alunos, contratos, mensalidades por Pix, aulas e chamada em um só lugar, no celular de quem dá aula e também cuida da academia. Um agente para WhatsApp está em desenvolvimento.",
-          status: "Em breve",
+          href: "https://treinaldo.com/",
+          cta: "treinaldo.com",
         },
         {
           name: "Agent Asaph",
@@ -374,7 +373,8 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
           name: "Treinaldo",
           category: "Martial arts academies",
           body: "Students, contracts, monthly fees paid by Pix, classes, and attendance in one place, on the phone of the instructor who also runs the academy. A WhatsApp agent is in development.",
-          status: "Coming soon",
+          href: "https://treinaldo.com/",
+          cta: "treinaldo.com",
         },
         {
           name: "Agent Asaph",
@@ -510,7 +510,8 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
           name: "Treinaldo",
           category: "Academias de artes marciales",
           body: "Alumnos, contratos, mensualidades por Pix, clases y asistencia en un solo lugar, en el móvil de quien enseña y también dirige la academia. Un agente para WhatsApp está en desarrollo.",
-          status: "Próximamente",
+          href: "https://treinaldo.com/",
+          cta: "treinaldo.com",
         },
         {
           name: "Agent Asaph",
@@ -596,7 +597,8 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
           name: "Treinaldo",
           category: "Clubs d’arts martiaux",
           body: "Élèves, contrats, mensualités par Pix, cours et présences au même endroit, sur le téléphone de la personne qui enseigne et gère aussi le club. Un agent WhatsApp est en développement.",
-          status: "Bientôt",
+          href: "https://treinaldo.com/",
+          cta: "treinaldo.com",
         },
         {
           name: "Agent Asaph",
@@ -673,7 +675,8 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
           name: "Treinaldo",
           category: "武术馆管理",
           body: "把学员、合同、Pix 月费、课程与考勤集中在一处，方便既授课又管理武馆的教练在手机上使用。WhatsApp 智能体正在开发中。",
-          status: "即将推出",
+          href: "https://treinaldo.com/",
+          cta: "treinaldo.com",
         },
         {
           name: "Agent Asaph",

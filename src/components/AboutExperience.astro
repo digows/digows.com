@@ -125,19 +125,16 @@ const otherProducts = content.agents.cards.filter((card) => !leadProductNames.in
 
         <h3 class="about-ledger-title about-reveal">{content.agents.othersTitle}</h3>
         <ul class="about-ledger about-reveal">
-          {otherProducts.map((product) => {
-            const RowTag = product.href ? "a" : "div";
-            return <li>
-              <RowTag class="about-ledger__row" href={product.href} target={product.href ? "_blank" : undefined} rel={product.href ? "noopener noreferrer" : undefined}>
+          {otherProducts.map((product) => <li>
+              <a class="about-ledger__row" href={product.href} target="_blank" rel="noopener noreferrer">
                 {productMarks[product.name]
                   ? <img src={productMarks[product.name]} alt="" width="384" height="384" loading="lazy" />
                   : <span class="about-ledger__clef" aria-hidden="true">𝄞</span>}
                 <div class="about-ledger__name"><strong>{product.name}</strong><span>{product.category}</span></div>
                 <p id={paragraphId(product.body)} data-article-paragraph>{product.body}</p>
-                <span class:list={["about-ledger__link", { "about-ledger__link--pending": !product.href }]}>{product.href ? <>{product.cta} <span aria-hidden="true">↗</span></> : product.status}</span>
-              </RowTag>
-            </li>;
-          })}
+                <span class="about-ledger__link">{product.cta} <span aria-hidden="true">↗</span></span>
+              </a>
+            </li>)}
         </ul>
       </section>
 
