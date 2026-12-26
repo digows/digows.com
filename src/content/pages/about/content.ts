@@ -56,6 +56,14 @@ export interface AboutContent
     readonly title: string;
     readonly body: string;
     readonly continuation: string;
+    readonly othersTitle: string;
+    /** Example conversation shown as the Jarvix visual. Messages alternate, starting with the agent. */
+    readonly demo: {
+      readonly business: string;
+      readonly messages: readonly string[];
+      readonly resultLabel: string;
+      readonly result: string;
+    };
     readonly cards: readonly {
       readonly name: string;
       readonly category: string;
@@ -162,6 +170,19 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
       title: "Software agora também é construído por software.",
       body: "Hoje, coding agents já leem repositórios inteiros, usam ferramentas, executam testes e trabalham em tarefas relativamente longas. OpenClaw, Hermes e outros assistentes mostram outra parte dessa mudança: software que mantém contexto e acompanha o trabalho por mais tempo.",
       continuation: "Quero usar este blog para registrar o que tenho aprendido construindo agentes para saúde, operação, atendimento e desenvolvimento: o que funciona, onde quebram e quais práticas de engenharia continuam fazendo diferença.",
+      othersTitle: "Outros produtos",
+      demo: {
+        business: "Clínica Sorriso",
+        messages: [
+          "Oi, Ana! Sua limpeza é amanhã, 9h, com a Dra. Paula. Confirma?",
+          "Consigo só depois das 11",
+          "Sem problema. Tenho 11h30 ou 14h. Qual prefere?",
+          "11h30",
+          "Remarcado para amanhã, 11h30. Te lembro 1h antes.",
+        ],
+        resultLabel: "De volta ao seu app",
+        result: "Ana remarcou para amanhã, 11h30.",
+      },
       cards: [
         {
           name: "Kavor",
@@ -182,34 +203,34 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
           category: "Saúde e dados clínicos",
           body: "Uma camada conversacional sobre HIS/RIS, CVIS e PACS. A equipe pergunta sobre atendimentos, exames e laudos dentro dos sistemas que já usa e confere cada resposta no registro de origem.",
           href: "https://keuron.ai/pt-br",
-          cta: "Visitar o site",
+          cta: "keuron.ai",
         },
         {
           name: "Gamifier",
           category: "Vendas e suporte",
           body: "Transforma a atividade do CRM em metas, desafios, rankings e recompensas. Conecta-se a ferramentas como HubSpot, Salesforce, Pipedrive e Zendesk.",
           href: "https://gamifier.co/",
-          cta: "Visitar o site",
+          cta: "gamifier.co",
         },
         {
           name: "Treinaldo",
           category: "Academias de artes marciais",
           body: "Alunos, contratos, mensalidades por Pix, aulas e chamada em um só lugar, no celular de quem dá aula e também cuida da academia. Um agente para WhatsApp está em desenvolvimento.",
-          status: "Em breve · treinaldo.com",
+          status: "Em breve",
         },
         {
           name: "Agent Asaph",
           category: "Ministérios de louvor",
           body: "Escalas, bandas e repertório organizados por conversa no WhatsApp. Importa playlists do YouTube e avisa cada músico com o material da sua função.",
           href: "https://agentasaph.com/",
-          cta: "Visitar o site",
+          cta: "agentasaph.com",
         },
         {
           name: "ViaFronteira",
           category: "Compras na fronteira",
           body: "Concierge de compras entre Brasil, Paraguai e Argentina pelo WhatsApp.",
           href: "https://www.instagram.com/viafronteira/",
-          cta: "Ver no Instagram",
+          cta: "Instagram",
         },
       ],
     },
@@ -307,6 +328,19 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
       title: "Software is now also built by software.",
       body: "Today, coding agents already read entire repositories, use tools, run tests, and work on fairly long tasks. OpenClaw, Hermes, and other assistants show another side of the change: software that keeps context and stays involved in the work for longer.",
       continuation: "I want to use this blog to record what I learn while building agents for healthcare, operations, service, and development: what works, where they break, and which engineering practices still make a difference.",
+      othersTitle: "Other products",
+      demo: {
+        business: "Bright Smile Dental",
+        messages: [
+          "Hi, Emma! Your cleaning is tomorrow at 9 am with Dr. Patel. Can you confirm?",
+          "I can only make it after 11",
+          "No problem. I have 11:30 am or 2 pm. Which works better?",
+          "11:30",
+          "Rescheduled for tomorrow at 11:30 am. I'll remind you an hour before.",
+        ],
+        resultLabel: "Back in your app",
+        result: "Emma rescheduled to tomorrow at 11:30 am.",
+      },
       cards: [
         {
           name: "Kavor",
@@ -327,34 +361,34 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
           category: "Healthcare and clinical data",
           body: "A conversational layer over HIS/RIS, CVIS, and PACS. Teams ask about visits, exams, and reports inside the systems they already use, and check every answer against the source record.",
           href: "https://keuron.ai/",
-          cta: "Visit the site",
+          cta: "keuron.ai",
         },
         {
           name: "Gamifier",
           category: "Sales and support",
           body: "Turns CRM activity into goals, challenges, leaderboards, and rewards. It connects to tools such as HubSpot, Salesforce, Pipedrive, and Zendesk.",
           href: "https://gamifier.co/",
-          cta: "Visit the site",
+          cta: "gamifier.co",
         },
         {
           name: "Treinaldo",
           category: "Martial arts academies",
           body: "Students, contracts, monthly fees paid by Pix, classes, and attendance in one place, on the phone of the instructor who also runs the academy. A WhatsApp agent is in development.",
-          status: "Coming soon · treinaldo.com",
+          status: "Coming soon",
         },
         {
           name: "Agent Asaph",
           category: "Worship teams",
           body: "Schedules, bands, and repertoire organized through WhatsApp conversations. It imports YouTube playlists and sends each musician the material for their role.",
           href: "https://agentasaph.com/",
-          cta: "Visit the site",
+          cta: "agentasaph.com",
         },
         {
           name: "ViaFronteira",
           category: "Cross-border shopping",
           body: "A WhatsApp shopping concierge across Brazil, Paraguay, and Argentina.",
           href: "https://www.instagram.com/viafronteira/",
-          cta: "View on Instagram",
+          cta: "Instagram",
         },
       ],
     },
@@ -430,6 +464,19 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
       eyebrow: "05 · Una nueva ingeniería de software", title: "El software ahora también es construido por software.",
       body: "Hoy los coding agents ya leen repositorios enteros, usan herramientas, ejecutan pruebas y trabajan en tareas relativamente largas. OpenClaw, Hermes y otros asistentes muestran otra parte del cambio: software que conserva contexto y acompaña el trabajo durante más tiempo.",
       continuation: "Quiero usar este blog para registrar lo que aprendo al construir agentes para salud, operaciones, atención y desarrollo: qué funciona, dónde fallan y qué prácticas de ingeniería siguen marcando la diferencia.",
+      othersTitle: "Otros productos",
+      demo: {
+        business: "Clínica Sonrisa",
+        messages: [
+          "¡Hola, Ana! Tu limpieza es mañana a las 9 h con la Dra. Paula. ¿Confirmas?",
+          "Solo puedo después de las 11",
+          "Sin problema. Tengo 11:30 o 14 h. ¿Cuál prefieres?",
+          "11:30",
+          "Reprogramada para mañana a las 11:30. Te lo recuerdo una hora antes.",
+        ],
+        resultLabel: "De vuelta en tu app",
+        result: "Ana reprogramó para mañana a las 11:30.",
+      },
       cards: [
         {
           name: "Kavor",
@@ -450,34 +497,34 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
           category: "Salud y datos clínicos",
           body: "Una capa conversacional sobre HIS/RIS, CVIS y PACS. El equipo pregunta por atenciones, exámenes e informes dentro de los sistemas que ya usa y verifica cada respuesta en el registro de origen.",
           href: "https://keuron.ai/es",
-          cta: "Visitar el sitio",
+          cta: "keuron.ai",
         },
         {
           name: "Gamifier",
           category: "Ventas y soporte",
           body: "Convierte la actividad del CRM en metas, desafíos, clasificaciones y recompensas. Se conecta con herramientas como HubSpot, Salesforce, Pipedrive y Zendesk.",
           href: "https://gamifier.co/",
-          cta: "Visitar el sitio",
+          cta: "gamifier.co",
         },
         {
           name: "Treinaldo",
           category: "Academias de artes marciales",
           body: "Alumnos, contratos, mensualidades por Pix, clases y asistencia en un solo lugar, en el móvil de quien enseña y también dirige la academia. Un agente para WhatsApp está en desarrollo.",
-          status: "Próximamente · treinaldo.com",
+          status: "Próximamente",
         },
         {
           name: "Agent Asaph",
           category: "Equipos de alabanza",
           body: "Turnos, bandas y repertorio organizados mediante conversaciones de WhatsApp. Importa playlists de YouTube y envía a cada músico el material de su función.",
           href: "https://agentasaph.com/",
-          cta: "Visitar el sitio",
+          cta: "agentasaph.com",
         },
         {
           name: "ViaFronteira",
           category: "Compras transfronterizas",
           body: "Concierge de compras entre Brasil, Paraguay y Argentina por WhatsApp.",
           href: "https://www.instagram.com/viafronteira/",
-          cta: "Ver en Instagram",
+          cta: "Instagram",
         },
       ],
     },
@@ -503,7 +550,20 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
     },
     eits: { eyebrow: "03 · Expérience accumulée", quote: "Après des dizaines de produits, les mêmes motifs commencent à réapparaître.", indicators: [{ value: "90+", label: "produits modélisés et suivis comme architecte" }, { value: "2", label: "exits — entreprises vendues ou intégrées" }, { value: "20+", label: "années à concevoir et construire des logiciels" }, { value: "~12", label: "tentatives de SaaS qui ne sont pas devenues des entreprises :)" }, { value: "des dizaines", label: "d’articles scientifiques et de publications techniques" }] },
     hinge: { eyebrow: "04 · La technologie comme répertoire", title: "La stack dépend du problème.", body: "J’ai travaillé avec de nombreux langages, frameworks et types de systèmes. Je ne cherche pas à défendre une stack universelle. Le choix dépend du problème, de l’équipe, des contraintes et de ceux qui maintiendront ensuite le logiciel.", continuation: "J’aime toujours découvrir une technologie, construire quelque chose de petit et comprendre où elle fonctionne — et où elle ne fonctionne pas. Certaines rejoignent le répertoire ; d’autres restent des expériences.", oldTools: ["Java", "Spring", "Hibernate", "BlazeDS", "Adobe Flex", "PHP", "Zend Framework", "JavaScript", "TypeScript", "SQL", "PostgreSQL", "Aurora", "Elasticsearch", "Rust", "Flutter", "REST", "Web", "Desktop", "Mobile", "SaaS", "PACS", "RIS", "DICOM", "DICOMweb", "Kubernetes", "AWS", "GitOps", "Cloud-native", "Observabilité", "Géotraitement", "Streaming audio et vidéo"], newTools: ["LLM", "Agents d’IA", "Coding agents", "Agent harnesses", "MCP", "Utilisation d’outils", "Ingénierie du contexte", "Orchestration", "OpenClaw", "Hermes", "Kavor", "Jarvix", "Keuron"] },
-    agents: { eyebrow: "05 · Une nouvelle ingénierie logicielle", title: "Le logiciel est désormais aussi construit par du logiciel.", body: "Les coding agents lisent déjà des dépôts entiers, utilisent des outils, exécutent des tests et travaillent sur des tâches assez longues. OpenClaw, Hermes et d’autres assistants montrent un autre aspect de cette évolution : des logiciels qui conservent le contexte et accompagnent le travail plus longtemps.", continuation: "Je veux consigner ici ce que j’apprends en construisant des agents pour la santé, les opérations, le service et le développement : ce qui fonctionne, leurs points de rupture et les pratiques d’ingénierie qui font toujours la différence.", cards: [
+    agents: { eyebrow: "05 · Une nouvelle ingénierie logicielle", title: "Le logiciel est désormais aussi construit par du logiciel.", body: "Les coding agents lisent déjà des dépôts entiers, utilisent des outils, exécutent des tests et travaillent sur des tâches assez longues. OpenClaw, Hermes et d’autres assistants montrent un autre aspect de cette évolution : des logiciels qui conservent le contexte et accompagnent le travail plus longtemps.", continuation: "Je veux consigner ici ce que j’apprends en construisant des agents pour la santé, les opérations, le service et le développement : ce qui fonctionne, leurs points de rupture et les pratiques d’ingénierie qui font toujours la différence.", othersTitle: "Autres produits",
+      demo: {
+        business: "Cabinet Sourire",
+        messages: [
+          "Bonjour Emma ! Votre détartrage est demain à 9 h avec la Dre Patel. Vous confirmez ?",
+          "Je ne peux qu’après 11 h",
+          "Pas de souci. J’ai 11 h 30 ou 14 h. Que préférez-vous ?",
+          "11 h 30",
+          "C’est reporté à demain, 11 h 30. Je vous le rappelle une heure avant.",
+        ],
+        resultLabel: "De retour dans votre application",
+        result: "Emma a reporté à demain, 11 h 30.",
+      },
+      cards: [
         {
           name: "Kavor",
           category: "Espace de travail pour coding agents",
@@ -523,34 +583,34 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
           category: "Santé et données cliniques",
           body: "Une couche conversationnelle au-dessus des HIS/RIS, CVIS et PACS. L’équipe interroge les visites, examens et comptes rendus dans les systèmes qu’elle utilise déjà et vérifie chaque réponse dans le dossier source.",
           href: "https://keuron.ai/",
-          cta: "Visiter le site",
+          cta: "keuron.ai",
         },
         {
           name: "Gamifier",
           category: "Vente et support",
           body: "Transforme l’activité du CRM en objectifs, défis, classements et récompenses. Se connecte à des outils comme HubSpot, Salesforce, Pipedrive et Zendesk.",
           href: "https://gamifier.co/",
-          cta: "Visiter le site",
+          cta: "gamifier.co",
         },
         {
           name: "Treinaldo",
           category: "Clubs d’arts martiaux",
           body: "Élèves, contrats, mensualités par Pix, cours et présences au même endroit, sur le téléphone de la personne qui enseigne et gère aussi le club. Un agent WhatsApp est en développement.",
-          status: "Bientôt · treinaldo.com",
+          status: "Bientôt",
         },
         {
           name: "Agent Asaph",
           category: "Équipes de louange",
           body: "Plannings, groupes et répertoire organisés par conversation sur WhatsApp. Importe des playlists YouTube et envoie à chaque musicien le matériel lié à son rôle.",
           href: "https://agentasaph.com/",
-          cta: "Visiter le site",
+          cta: "agentasaph.com",
         },
         {
           name: "ViaFronteira",
           category: "Achats transfrontaliers",
           body: "Concierge d’achats entre le Brésil, le Paraguay et l’Argentine sur WhatsApp.",
           href: "https://www.instagram.com/viafronteira/",
-          cta: "Voir sur Instagram",
+          cta: "Instagram",
         },
       ] },
     human: { eyebrow: "06 · Musique", title: "Loin des écrans, mon loisir est la musique.", body: "J’ai un studio, quelques guitares et beaucoup trop de pédales. J’aime tester des combinaisons, travailler les timbres et jouer sans transformer chaque chose en projet ou en produit.", music: "Parfois, cela devient de la musique. Parfois, seulement du bruit. Les deux comptent." },
@@ -567,7 +627,20 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
     distance: { eyebrow: "02 · 当距离不再重要", title: "毕业之前，工作就已经跨越国界。", body: "这些文章最初只是我对大学所学的总结。读者逐渐增加，科技活动的演讲邀请接踵而来，随后我与一家葡萄牙公司签订了合同。第一份学位尚未完成时，我已经在伊瓜苏市远程工作、领取欧元报酬，而合作的人从未与我共处一室。", continuation: ["之后是美国公司的项目，再后来是圣保罗的机构。远程工作成为通用说法之前，距离就已经不再是障碍。维系合作的不是物理上的在场，而是快速学习、清晰沟通和持续交付。", "EITS 由此诞生。这家软件公司运营了 19 年。我开始汇集项目、组建团队，并负责差异很大的产品架构。", "Gamifier 同期出现。我把开发团队采用的游戏化实践，做成了面向销售和支持的 SaaS。", "之后是连接巴西、巴拉圭和阿根廷的市场 ViaFronteira。它在不到一年内达到 3 万活跃用户，但商业上未能持续。近几年，我更多地从事医疗、DICOM 与医院运营。现在我再次回到小型实验，这次围绕 LLM、智能体和 coding agent。"], places: [{ place: "巴西", note: "起点" }, { place: "葡萄牙", note: "早期远程项目" }, { place: "美国", note: "产品与市场" }, { place: "世界", note: "产品、医疗与智能体" }], references: [{ label: "Blogspot", href: "https://e-digows.blogspot.com/" }, { label: "EITS", href: "https://www.eits.com.br/blog/" }, { label: "Gamifier", href: "https://gamifier.co/blog/" }, { label: "ViaFronteira", href: "https://www.instagram.com/viafronteira/" }, { label: "医疗", href: "https://epeople.com.br/" }, { label: "人工智能与智能体", href: "/zh-hans/主题/人工智能与智能体/" }], quote: "在远程工作成为日常之前。" },
     eits: { eyebrow: "03 · 积累的经验", quote: "经历几十个产品之后，模式开始重复出现。", indicators: [{ value: "90+", label: "作为架构师参与建模和跟进的产品" }, { value: "2", label: "次退出——业务被出售或整合" }, { value: "20+", label: "年软件设计与构建经验" }, { value: "~12", label: "次未成为业务的 SaaS 尝试 :)" }, { value: "数十篇", label: "科研论文与技术文章" }] },
     hinge: { eyebrow: "04 · 技术是一套工具谱系", title: "技术栈取决于问题。", body: "我使用过许多语言、框架和系统类型。我无意为所有问题捍卫同一套技术栈。选择取决于问题、团队、约束，以及日后维护软件的人。", continuation: "我仍然喜欢打开一项新技术，做一个小东西，理解它在哪里有效、又在哪里无效。有些进入工具谱系，有些只停留在实验中。", oldTools: ["Java", "Spring", "Hibernate", "BlazeDS", "Adobe Flex", "PHP", "Zend Framework", "JavaScript", "TypeScript", "SQL", "PostgreSQL", "Aurora", "Elasticsearch", "Rust", "Flutter", "REST", "Web", "桌面", "移动端", "SaaS", "PACS", "RIS", "DICOM", "DICOMweb", "Kubernetes", "AWS", "GitOps", "云原生", "可观测性", "地理处理", "音视频流"], newTools: ["LLM", "人工智能体", "Coding agent", "Agent harness", "MCP", "工具使用", "上下文工程", "编排", "OpenClaw", "Hermes", "Kavor", "Jarvix", "Keuron"] },
-    agents: { eyebrow: "05 · 一种新的软件工程", title: "软件如今也由软件来构建。", body: "如今，coding agent 已经能够读取完整代码库、使用工具、运行测试，并处理相对长期的任务。OpenClaw、Hermes 等助手呈现了变化的另一面：软件可以保留上下文，更长时间地参与工作。", continuation: "我希望用这个博客记录自己在为医疗、运营、服务和开发构建智能体时学到的内容：什么有效、哪里会失败，以及哪些工程实践依然重要。", cards: [
+    agents: { eyebrow: "05 · 一种新的软件工程", title: "软件如今也由软件来构建。", body: "如今，coding agent 已经能够读取完整代码库、使用工具、运行测试，并处理相对长期的任务。OpenClaw、Hermes 等助手呈现了变化的另一面：软件可以保留上下文，更长时间地参与工作。", continuation: "我希望用这个博客记录自己在为医疗、运营、服务和开发构建智能体时学到的内容：什么有效、哪里会失败，以及哪些工程实践依然重要。", othersTitle: "其他产品",
+      demo: {
+        business: "微笑牙科",
+        messages: [
+          "你好，小安！你的洁牙预约是明天上午 9 点，由陈医生接诊。可以确认吗？",
+          "我 11 点以后才有空",
+          "没问题。11:30 或 14:00 都可以，你选哪个？",
+          "11:30",
+          "已改到明天 11:30，我会提前一小时提醒你。",
+        ],
+        resultLabel: "返回你的应用",
+        result: "小安已改约明天 11:30。",
+      },
+      cards: [
         {
           name: "Kavor",
           category: "coding agent 工作空间",
@@ -587,34 +660,34 @@ export const aboutContent: Readonly<Record<Locale, AboutContent>> = {
           category: "医疗与临床数据",
           body: "构建在 HIS/RIS、CVIS 与 PACS 之上的对话层。团队可在现有系统中查询就诊、检查与报告，并对照原始记录核实每个回答。",
           href: "https://keuron.ai/",
-          cta: "访问网站",
+          cta: "keuron.ai",
         },
         {
           name: "Gamifier",
           category: "销售与客服",
           body: "把 CRM 活动转化为目标、挑战、排行榜与奖励，可连接 HubSpot、Salesforce、Pipedrive 和 Zendesk 等工具。",
           href: "https://gamifier.co/",
-          cta: "访问网站",
+          cta: "gamifier.co",
         },
         {
           name: "Treinaldo",
           category: "武术馆管理",
           body: "把学员、合同、Pix 月费、课程与考勤集中在一处，方便既授课又管理武馆的教练在手机上使用。WhatsApp 智能体正在开发中。",
-          status: "即将推出 · treinaldo.com",
+          status: "即将推出",
         },
         {
           name: "Agent Asaph",
           category: "敬拜团队",
           body: "通过 WhatsApp 对话安排排班、乐队与曲目。可导入 YouTube 播放列表，并向每位乐手发送与其角色对应的资料。",
           href: "https://agentasaph.com/",
-          cta: "访问网站",
+          cta: "agentasaph.com",
         },
         {
           name: "ViaFronteira",
           category: "跨境购物",
           body: "通过 WhatsApp 提供巴西、巴拉圭与阿根廷之间的购物礼宾服务。",
           href: "https://www.instagram.com/viafronteira/",
-          cta: "在 Instagram 查看",
+          cta: "Instagram",
         },
       ] },
     human: { eyebrow: "06 · 音乐", title: "离开屏幕，我的爱好是音乐。", body: "我有一间录音室、几把吉他，以及多得有点过分的效果器。我喜欢尝试组合、调整音色，也喜欢在不把一切都变成项目或产品的前提下演奏。", music: "有时会成为音乐，有时只是噪声。两者都值得。" },
