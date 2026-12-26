@@ -11,6 +11,7 @@ tags: ["agentes de código", "harness", "testes de arquitetura", "arquitetura de
 draft: false
 translationKey: "2026/12/26/the-best-harness-for-ai-is-the-code-itself"
 translationOf: "2026/12/26/the-best-harness-for-ai-is-the-code-itself"
+featuredImage: "/media/posts/executable-architecture/shared/bridle-on-stable-wall.webp"
 legacy: false
 editorial:
   quickSummary: "Uma regra escrita num arquivo é só um pedido: a IA pode ler e esquecer. Um teste que falha não depende disso. Como ficou barato escrever código e testes, vale ter um programa só para cobrar as regras do projeto."
@@ -43,6 +44,8 @@ editorial:
     - "2025/09/02/the-ifless-principle-designing-apis-without-hidden-decisions"
   copyReviewed: true
 ---
+
+<img src="/media/posts/executable-architecture/shared/bridle-on-stable-wall.webp" alt="Rédea e cabeçada de couro gastas, penduradas num prego enferrujado na parede de tábuas de um estábulo." width="1344" height="756" loading="eager" fetchpriority="high" />
 
 "Você não tá lendo o AGENTS.md."
 

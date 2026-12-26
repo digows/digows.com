@@ -11,6 +11,7 @@ tags: ["agents de code", "harness", "tests d'architecture", "architecture logici
 draft: false
 translationKey: "2026/12/26/the-best-harness-for-ai-is-the-code-itself"
 translationOf: "2026/12/26/the-best-harness-for-ai-is-the-code-itself"
+featuredImage: "/media/posts/executable-architecture/shared/bridle-on-stable-wall.webp"
 legacy: false
 editorial:
   quickSummary: "Une règle écrite dans un fichier n'est qu'une demande : l'IA peut la lire et l'oublier. Un test qui échoue ne dépend pas de ça. Maintenant que le code et les tests coûtent peu à écrire, un programme dédié aux règles du projet vaut le coup."
@@ -43,6 +44,8 @@ editorial:
     - "2025/09/02/the-ifless-principle-designing-apis-without-hidden-decisions"
   copyReviewed: true
 ---
+
+<img src="/media/posts/executable-architecture/shared/bridle-on-stable-wall.webp" alt="Une bride en cuir usée et ses rênes, suspendues à un clou rouillé sur le mur en planches d'une écurie." width="1344" height="756" loading="eager" fetchpriority="high" />
 
 « Tu ne lis pas le AGENTS.md. »
 

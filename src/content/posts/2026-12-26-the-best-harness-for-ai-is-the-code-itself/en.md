@@ -10,6 +10,7 @@ categories: ["Software engineering", "AI agents"]
 tags: ["coding agents", "harness", "architecture tests", "software architecture"]
 draft: false
 translationKey: "2026/12/26/the-best-harness-for-ai-is-the-code-itself"
+featuredImage: "/media/posts/executable-architecture/shared/bridle-on-stable-wall.webp"
 legacy: false
 editorial:
   quickSummary: "A rule written in a file is only a request: AI can read it and forget it. A failing test doesn't depend on that. Now that code and tests are cheap to write, it pays to have a program that only enforces the project's rules."
@@ -42,6 +43,8 @@ editorial:
     - "2025/09/02/the-ifless-principle-designing-apis-without-hidden-decisions"
   copyReviewed: true
 ---
+
+<img src="/media/posts/executable-architecture/shared/bridle-on-stable-wall.webp" alt="A worn leather bridle and reins hanging from a rusty nail on the plank wall of a stable." width="1344" height="756" loading="eager" fetchpriority="high" />
 
 "You're not reading AGENTS.md."
 

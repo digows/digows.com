@@ -11,6 +11,7 @@ tags: ["编程智能体", "harness", "架构测试", "软件架构"]
 draft: false
 translationKey: "2026/12/26/the-best-harness-for-ai-is-the-code-itself"
 translationOf: "2026/12/26/the-best-harness-for-ai-is-the-code-itself"
+featuredImage: "/media/posts/executable-architecture/shared/bridle-on-stable-wall.webp"
 legacy: false
 editorial:
   quickSummary: "写在文件里的规则只是一个请求，AI 读过也可能忘掉。失败的测试不靠它的自觉。现在写代码、写测试都很便宜，值得专门写一个程序来守住项目的规则，让 AI 自己看到错误并改正。"
@@ -43,6 +44,8 @@ editorial:
     - "2025/09/02/the-ifless-principle-designing-apis-without-hidden-decisions"
   copyReviewed: true
 ---
+
+<img src="/media/posts/executable-architecture/shared/bridle-on-stable-wall.webp" alt="一副磨旧的皮革马笼头和缰绳，挂在马厩木板墙上的一颗生锈钉子上。" width="1344" height="756" loading="eager" fetchpriority="high" />
 
 “你根本没在读 AGENTS.md。”
 
