@@ -3,6 +3,7 @@ title: "Neuf femmes ne font pas un bébé en un mois : pourquoi les petites équ
 description: "Pourquoi ajouter des personnes peut retarder un projet complexe, et comment de petites équipes réduisent la coordination, préservent le contexte et livrent mieux."
 permalink: "2025/08/27/neuf-femmes-ne-font-pas-un-bebe-en-un-mois-pourquoi-les-petites-equipes-livrent-davantage"
 publishedAt: "2025-08-27T20:23:11.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-12"
 language: "fr"
 categories: ["Ingénierie logicielle"]
@@ -43,9 +44,11 @@ La loi de Brooks avance trois raisons :
 
 ## Plaidoyer pour de petites équipes concentrées
 
-Les approches agiles défendent depuis longtemps les petites équipes pluridisciplinaires. Jeff Bezos a popularisé chez Amazon la règle de **l’équipe à deux pizzas** : si deux pizzas ne suffisent pas à nourrir l’équipe, elle est probablement trop grande.
+Les approches agiles défendent depuis longtemps les petites équipes pluridisciplinaires. Jeff Bezos a popularisé chez Amazon la règle de **[l’équipe à deux pizzas](https://docs.aws.amazon.com/whitepapers/latest/introduction-devops-aws/two-pizza-teams.html)** : si deux pizzas ne suffisent pas à nourrir l’équipe, elle est probablement trop grande.
 
 Une petite équipe communique moins, décide plus vite et conserve une responsabilité claire. Les analyses de projets logiciels situent souvent entre quatre et cinq personnes une zone d’efficacité. Le chiffre varie selon le domaine, mais la tendance reste la même : agrandir le groupe n’apporte pas un gain linéaire et peut accroître les défauts et les coûts.
+
+La recherche n’est pas unanime. [Gote et d’autres](https://arxiv.org/abs/2201.04588) ont comparé des études fondées sur des données de GitHub : certaines montrent des personnes moins productives dans les grandes équipes, d’autres montrent l’inverse.
 
 ## Mon nombre pratique : trois développeurs
 

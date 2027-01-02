@@ -3,6 +3,7 @@ title: "九位女性也不能一个月生出一个孩子：为什么小团队交
 description: "为什么增加开发者可能拖慢复杂项目，以及小而专注的团队如何降低协调成本、保留上下文并改善交付。"
 permalink: "2025/08/27/why-smaller-software-teams-deliver-more"
 publishedAt: "2025-08-27T20:23:11.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-12"
 language: "zh-Hans"
 categories: ["软件工程"]
@@ -43,9 +44,11 @@ Fred Brooks 在 _The Mythical Man-Month_ 中准确描述了这一点：向一个
 
 ## 小而专注的团队为何有效
 
-敏捷实践长期倡导小型跨职能团队。Jeff Bezos 在 Amazon 推广过**两张披萨团队**规则：如果两张披萨喂不饱一个团队，它可能已经太大了。
+敏捷实践长期倡导小型跨职能团队。Jeff Bezos 在 Amazon 推广过**[两张披萨团队](https://docs.aws.amazon.com/whitepapers/latest/introduction-devops-aws/two-pizza-teams.html)**规则：如果两张披萨喂不饱一个团队，它可能已经太大了。
 
 小团队减少沟通，更快做出决策，也更容易维持清晰责任。软件项目分析经常把四到五人视为高效区间。准确数字取决于领域，但方向一致：人数增加不会带来线性收益，反而可能提高缺陷与成本。
+
+研究结论并不一致。[Gote 等人](https://arxiv.org/abs/2201.04588)比较了多项基于 GitHub 数据的研究：有些显示团队越大，个人生产力越低，另一些则得出相反的结果。
 
 ## 我的实践数字：三位开发者
 

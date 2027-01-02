@@ -3,7 +3,7 @@ title: "Nine Women Can't Make One Baby: Why Smaller Software Teams Deliver More"
 description: "Why adding developers can delay complex software projects—and how small, focused teams reduce coordination costs and preserve ownership."
 permalink: "2025/08/27/nine-women-cant-make-one-baby-why-smaller-software-teams-deliver-more"
 publishedAt: "2025-08-27T20:23:11.000Z"
-updatedAt: "2025-08-27T20:51:06.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-11"
 language: "en"
 categories: ["Software Engineering"]
@@ -47,9 +47,11 @@ These forces mean that there is an upper limit to the productivity gains you can
 
 ### The case for small, focused teams
 
-For decades, agile practitioners have advocated small, cross‑functional teams. Jeff Bezos famously framed Amazon’s **two‑pizza team rule**: if a team cannot be fed with two pizzas, it is too big . The rationale is that small teams minimize communication overhead, allow rapid decision‑making, and foster accountability. Harvard psychologist **J. Richard Hackman** also warned that larger groups suffer from process problems and dysfunctional dynamics.
+For decades, agile practitioners have advocated small, cross‑functional teams. Jeff Bezos famously framed Amazon’s **[two‑pizza team rule](https://docs.aws.amazon.com/whitepapers/latest/introduction-devops-aws/two-pizza-teams.html)**: if a team cannot be fed with two pizzas, it is too big . The rationale is that small teams minimize communication overhead, allow rapid decision‑making, and foster accountability. Harvard psychologist **J. Richard Hackman** also warned that larger groups suffer from process problems and dysfunctional dynamics.
 
 Research backs this up. **Mike Cohn** cites a study in which teams were asked whether their group was too large to achieve the best result. Nearly everyone agreed that teams become inefficient above five members . Analysing over 1,000 software projects, **Kate Armel** found that projects delivered by teams of four or fewer developers were far more cost‑efficient and had fewer defects than those built by larger teams . The data suggests that **four to five** people is a sweet spot for most agile projects.
+
+The research isn’t unanimous. [Gote and others](https://arxiv.org/abs/2201.04588) compared studies based on GitHub data: some show people being less productive in larger teams, and others show the opposite.
 
 ### My own “magic number”: three developers
 

@@ -4,6 +4,7 @@ seoTitle: "Spécifier une fonctionnalité avec des agents avant de coder"
 description: "Je raconte comment une interview menée avec des agents a changé ma stack, simplifié mon architecture et corrigé un besoin avant la première ligne de code."
 permalink: "2026/07/15/j-ai-passe-des-heures-a-specifier-une-fonctionnalite-avec-des-agents-et-j-ai-change-le-besoin"
 publishedAt: "2026-07-15T16:00:00.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-14"
 language: fr
 categories:
@@ -153,6 +154,8 @@ L’ingénierie logicielle reste donc souveraine. C’est l’ingénieur qui fou
 On peut transformer cette méthode en processus très sophistiqué et très inutile. Il suffit de mesurer la qualité au nombre de questions, à la taille de la spec ou au volume de tokens consommés.
 
 Un agent est parfaitement capable d’inventer des scénarios improbables, de reformuler trois fois la même incertitude et de proposer une architecture complète pour un problème encore mal compris. La documentation augmente alors, mais la connaissance non.
+
+Birgitta Böckeler [a testé trois outils de développement guidé par les specs](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) et a ressenti quelque chose de similaire. Pour un petit bug, l’un d’eux a généré 16 critères d’acceptation. Elle conclut qu’elle préfère relire du code plutôt qu’autant de fichiers Markdown.
 
 J’utilise quelques freins simples :
 

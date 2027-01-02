@@ -4,6 +4,7 @@ seoTitle: "How agent interviews changed my software requirement"
 description: "A practical way to use coding agents as specification interviewers, expose consequential unknowns, and change bad decisions before they become code."
 permalink: "2026/07/15/i-spent-hours-specifying-a-feature-with-agents-and-changed-the-requirement"
 publishedAt: "2026-07-15T16:00:00.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-14"
 language: "en"
 categories:
@@ -169,6 +170,8 @@ The cost is real: more time, more tokens and sometimes far more analysis than th
 The strongest objection to this method is simple: an agent can generate an impressive pile of questions and still leave you with a bad decision.
 
 It can invent edge cases, repeat the same uncertainty in different words, recommend fashionable architecture and write a specification too broad to implement. A long document can make weak assumptions feel official. The 100-question example becomes ridiculous if question 83 has no chance of changing anything.
+
+Birgitta Böckeler [tried three spec-driven development tools](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) and felt something similar. For a small bug, one of them generated 16 acceptance criteria. She concludes that she would rather review code than that many Markdown files.
 
 My controls are equally simple:
 

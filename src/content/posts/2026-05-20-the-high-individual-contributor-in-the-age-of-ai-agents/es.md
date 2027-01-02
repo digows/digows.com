@@ -3,6 +3,7 @@ title: "El High Individual Contributor en la era de los agentes de IA"
 description: "Cómo los profesionales individuales sénior pueden ampliar su capacidad con agentes de IA sin renunciar al criterio, el contexto ni la responsabilidad."
 permalink: "2026/05/20/el-high-individual-contributor-en-la-era-de-los-agentes-de-ia"
 publishedAt: "2026-05-20T02:40:00.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-12"
 language: "es"
 categories: ["Reflexiones"]
@@ -74,6 +75,8 @@ Ese alguien sigue siendo el ingeniero que entiende que el software no es solo c�
 ## De programar a orquestar
 
 Un IC fuerte ya no es solo quien implementa personalmente una funcionalidad de extremo a extremo. Eso sigue importando, pero el papel se expande hacia la orquestación técnica.
+
+Addy Osmani describe este cambio como [pasar de director de orquesta a orquestador](https://addyosmani.com/blog/future-agentic-coding/) y recuerda que la persona sigue siendo responsable de lo que llega a producción.
 
 El ingeniero moderno de alto impacto necesita:
 

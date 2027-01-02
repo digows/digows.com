@@ -3,6 +3,7 @@ title: "Le High Individual Contributor à l’ère des agents d’IA"
 description: "Comment les contributeurs individuels seniors peuvent étendre leur capacité avec des agents d’IA sans renoncer au jugement, au contexte ni à la responsabilité."
 permalink: "2026/05/20/le-high-individual-contributor-a-l-ere-des-agents-d-ia"
 publishedAt: "2026-05-20T02:40:00.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-12"
 language: "fr"
 categories: ["Réflexions"]
@@ -74,6 +75,8 @@ Cette personne reste l’ingénieur qui comprend que le logiciel n’est pas seu
 ## Du code à l’orchestration
 
 Un IC solide n’est plus uniquement celui qui implémente personnellement une fonctionnalité de bout en bout. Cela compte toujours, mais le rôle s’étend vers l’orchestration technique.
+
+Addy Osmani décrit ce changement comme [le passage de chef d’orchestre à orchestrateur](https://addyosmani.com/blog/future-agentic-coding/) et rappelle que l’humain reste responsable de ce qui part en production.
 
 L’ingénieur moderne à fort impact doit :
 

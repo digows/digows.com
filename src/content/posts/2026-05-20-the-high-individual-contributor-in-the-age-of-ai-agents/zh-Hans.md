@@ -3,6 +3,7 @@ title: "人工智能体时代的 High Individual Contributor"
 description: "资深个人贡献者如何借助人工智能体扩大执行能力，同时保留判断、上下文与工程责任。"
 permalink: "2026/05/20/high-individual-contributor-in-the-age-of-ai-agents"
 publishedAt: "2026-05-20T02:40:00.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-12"
 language: "zh-Hans"
 categories: ["思考"]
@@ -80,6 +81,8 @@ editorial:
 个人贡献者的角色也在改变。
 
 优秀的 IC 不再只是能够亲自端到端实现功能的人。这仍然重要，但角色正在扩展到技术编排。
+
+Addy Osmani 把这种变化描述为[从指挥到编排者](https://addyosmani.com/blog/future-agentic-coding/)，并提醒：对最终上线的东西负责的，仍然是人。
 
 现代高影响力工程师需要：
 

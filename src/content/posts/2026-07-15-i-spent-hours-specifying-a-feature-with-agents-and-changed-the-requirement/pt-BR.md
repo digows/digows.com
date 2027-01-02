@@ -4,6 +4,7 @@ seoTitle: "Como especificar features com agentes antes de escrever código"
 description: "Como entrevistas com agentes ampliaram a análise de uma feature, mudaram decisões de stack e arquitetura e expuseram riscos antes da implementação."
 permalink: "2026/07/15/passei-horas-especificando-feature-agentes-mudei-requisito"
 publishedAt: "2026-07-15T16:00:00.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-14"
 language: "pt-BR"
 categories: ["Engenharia de Software", "Arquitetura", "Inteligência Artificial"]
@@ -141,6 +142,8 @@ A pesquisa em engenharia de requisitos segue uma direção parecida. Um trabalho
 Há um contraponto forte. Uma entrevista longa pode produzir centenas de perguntas, vários documentos e uma sensação enorme de rigor sem reduzir um único risco real.
 
 Agents inventam edge cases, repetem a mesma dúvida com palavras diferentes e sugerem a arquitetura da moda. Se o contexto estiver errado, um modelo mais capaz apenas argumenta melhor a favor da premissa errada.
+
+Birgitta Böckeler [testou três ferramentas de desenvolvimento guiado por spec](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) e sentiu algo parecido. Num bug pequeno, uma delas gerou 16 critérios de aceitação. Ela conclui que prefere revisar código a revisar tantos arquivos Markdown.
 
 Por isso, eu corto o processo quando:
 

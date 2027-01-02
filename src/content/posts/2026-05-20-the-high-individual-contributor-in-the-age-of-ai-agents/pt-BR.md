@@ -3,6 +3,7 @@ title: "O High Individual Contributor na era dos agentes de IA"
 description: "Como profissionais individuais seniores podem ampliar sua capacidade com agentes de IA sem abrir mão de julgamento, contexto e responsabilidade."
 permalink: "2026/05/20/o-high-individual-contributor-na-era-dos-agentes-de-ia"
 publishedAt: "2026-05-20T02:40:00.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-11"
 language: "pt-BR"
 categories: ["Reflexões"]
@@ -108,6 +109,8 @@ Software é um sistema de decisões. Agentes de IA tornam essas decisões mais r
 O papel do individual contributor também está mudando.
 
 Um IC forte já não é apenas quem consegue implementar pessoalmente uma funcionalidade de ponta a ponta. Isso ainda importa, mas o papel está se expandindo em direção à orquestração técnica.
+
+Addy Osmani descreve essa mudança como [passar de maestro a orquestrador](https://addyosmani.com/blog/future-agentic-coding/) e lembra que a pessoa continua responsável pelo que vai para produção.
 
 O engenheiro moderno de alto impacto precisa:
 

@@ -3,6 +3,7 @@ title: "The High Individual Contributor in the Age of AI Agents"
 description: "How senior individual contributors can use AI agents to expand execution capacity while retaining judgment, ownership, and system-level thinking."
 permalink: "2026/05/20/the-high-individual-contributor-in-the-age-of-ai-agents"
 publishedAt: "2026-05-20T02:40:00.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-11"
 language: "en"
 categories: ["Random Thoughts"]
@@ -168,6 +169,8 @@ A strong IC is no longer only someone who can personally implement a feature end
 That still matters.
 
 But now the role is expanding toward technical orchestration.
+
+Addy Osmani describes this shift as [going from conductor to orchestrator](https://addyosmani.com/blog/future-agentic-coding/), and points out that the human remains accountable for what ships.
 
 The modern high-impact engineer needs to:
 

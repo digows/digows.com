@@ -5,6 +5,7 @@ description: >-
   Un caso real sobre entrevistas de requisitos con agentes: las preguntas cambiaron el stack, simplificaron la arquitectura y corrigieron una regla antes de escribir código.
 permalink: "2026/07/15/pase-horas-especificando-una-funcionalidad-con-agentes-y-cambie-el-requisito"
 publishedAt: "2026-07-15T16:00:00.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-14"
 language: "es"
 categories:
@@ -122,6 +123,8 @@ Para que una ronda así no se vuelva absurda, uso estos filtros:
 ## El agente no reemplaza la prueba
 
 El argumento más fuerte contra este proceso es justo: puede convertirse en teatro de análisis. Es fácil confundir una conversación larga con profundidad. Un modelo puede inventar un caso límite improbable, repetir la misma duda con otras palabras o dibujar una arquitectura impecable para un problema que no existe.
+
+Birgitta Böckeler [probó tres herramientas de desarrollo guiado por specs](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) y sintió algo parecido. Para un bug pequeño, una de ellas generó 16 criterios de aceptación. Su conclusión es que prefiere revisar código antes que tantos archivos Markdown.
 
 Por eso no mido la calidad de la spec por páginas ni por cantidad de preguntas. Pregunto: ¿qué decisión cambió?, ¿qué contradicción desapareció?, ¿qué riesgo quedó delimitado?, ¿qué todavía exige evidencia?
 

@@ -4,6 +4,7 @@ seoTitle: "用智能体做需求访谈：我为什么在写代码前改了需求
 description: "一次真实而匿名的功能梳理经历：智能体如何通过需求访谈暴露错误假设、改变技术选择，并把能实现的部分和仍需验证的风险分开。"
 permalink: "2026/07/15/yong-agents-zuo-xuqiu-fangtan-hou-wo-gai-le-xuqiu"
 publishedAt: "2026-07-15T16:00:00.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-14"
 language: "zh-Hans"
 categories:
@@ -141,6 +142,8 @@ Plan 模式适合分阶段检查上下文并建立决策门槛。[Codex](https:/
 这个方法最强的反对意见完全成立：长时间和智能体讨论，可能只是在制造分析表演。
 
 智能体很擅长继续提问。它也很擅长把一个简单问题扩展成安全、扩展性、治理、平台化和未来十年的路线图。只要你不叫停，它甚至能把一个小工具设计成组织架构。问题越多，不代表理解越深；文档越厚，也不代表证据越强。
+
+Birgitta Böckeler [试用了三款规格驱动开发工具](https://www.martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)，也有类似的感受。一个小 bug，其中一款工具就生成了 16 条验收标准。她的结论是：与其评审这么多 Markdown 文件，她宁愿评审代码。
 
 我的控制方法很简单：
 

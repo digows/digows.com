@@ -3,6 +3,7 @@ title: "Nueve mujeres no hacen un bebé en un mes: por qué los equipos pequeño
 description: "Por qué añadir personas puede retrasar proyectos complejos y cómo los equipos pequeños reducen coordinación, conservan contexto y entregan mejor."
 permalink: "2025/08/27/nueve-mujeres-no-hacen-un-bebe-en-un-mes-por-que-los-equipos-pequenos-entregan-mas"
 publishedAt: "2025-08-27T20:23:11.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-12"
 language: "es"
 categories: ["Ingeniería de software"]
@@ -43,9 +44,11 @@ Llega un punto en que el coste de coordinación e integración supera el benefic
 
 ## El argumento a favor de equipos pequeños y enfocados
 
-Las prácticas ágiles llevan décadas defendiendo equipos pequeños y multidisciplinares. Jeff Bezos popularizó en Amazon la regla del **equipo de dos pizzas**: si dos pizzas no alimentan al equipo, probablemente sea demasiado grande.
+Las prácticas ágiles llevan décadas defendiendo equipos pequeños y multidisciplinares. Jeff Bezos popularizó en Amazon la regla del **[equipo de dos pizzas](https://docs.aws.amazon.com/whitepapers/latest/introduction-devops-aws/two-pizza-teams.html)**: si dos pizzas no alimentan al equipo, probablemente sea demasiado grande.
 
 Los equipos pequeños reducen la comunicación, deciden más rápido y mantienen una responsabilidad clara. Análisis de proyectos de software sitúan con frecuencia entre cuatro y cinco personas una franja eficiente. La cifra exacta depende del dominio, pero la dirección es consistente: aumentar el grupo no produce una ganancia lineal y puede elevar defectos y costes.
+
+La investigación no es unánime. [Gote y otros](https://arxiv.org/abs/2201.04588) compararon estudios hechos con datos de GitHub: algunos muestran personas menos productivas en equipos más grandes, y otros muestran lo contrario.
 
 ## Mi número práctico: tres desarrolladores
 

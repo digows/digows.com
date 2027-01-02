@@ -3,6 +3,7 @@ title: "Nove mulheres não fazem um bebê em um mês: por que times menores entr
 description: "Por que adicionar pessoas pode atrasar projetos complexos — e como times pequenos reduzem coordenação, preservam contexto e entregam melhor."
 permalink: "2025/08/27/nove-mulheres-nao-fazem-um-bebe-em-um-mes-por-que-times-menores-entregam-mais"
 publishedAt: "2025-08-27T20:23:11.000Z"
+updatedAt: "2027-01-02T03:00:00.000Z"
 reviewedAt: "2026-07-11"
 language: "pt-BR"
 categories: ["Engenharia de Software"]
@@ -48,11 +49,13 @@ Essas forças impõem um limite ao ganho obtido simplesmente adicionando desenvo
 
 ## O caso a favor de times pequenos e focados
 
-Há décadas, práticas ágeis defendem times pequenos e multifuncionais. Jeff Bezos popularizou na Amazon a regra do **time de duas pizzas**: se duas pizzas não alimentam a equipe, ela provavelmente é grande demais.
+Há décadas, práticas ágeis defendem times pequenos e multifuncionais. Jeff Bezos popularizou na Amazon a regra do **[time de duas pizzas](https://docs.aws.amazon.com/whitepapers/latest/introduction-devops-aws/two-pizza-teams.html)**: se duas pizzas não alimentam a equipe, ela provavelmente é grande demais.
 
 A lógica é que times menores reduzem a comunicação, decidem mais rapidamente e preservam responsabilidade clara. O pesquisador J. Richard Hackman também alertava que grupos maiores sofrem mais com problemas de processo e dinâmicas disfuncionais.
 
 Relatos e análises de projetos de software frequentemente colocam quatro ou cinco pessoas como uma faixa eficiente. A conclusão exata varia conforme o domínio, mas a direção é consistente: aumentar o grupo não produz ganho linear e pode elevar defeitos e custo.
+
+A pesquisa não é unânime. [Gote e outros](https://arxiv.org/abs/2201.04588) compararam estudos feitos com dados do GitHub: alguns mostram pessoas menos produtivas em times maiores, e outros mostram o contrário.
 
 ## Meu número prático: três desenvolvedores
 
